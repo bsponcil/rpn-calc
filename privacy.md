@@ -1,25 +1,30 @@
-# Privacy Policy — Udvar-Hazy Audio Tour
+# RPN Calc Privacy Policy
 
-**Effective date:** November 24, 2026
+**Effective date:** December 22, 2026
 
-Udvar-Hazy Audio Tour ("the app") is a free, independent audio tour of the Smithsonian's Steven F. Udvar-Hazy Center, created by Brian Douglas. This policy explains how the app handles your information.
+RPN Calc is a calculator app for iPhone. This policy explains what happens to your information when you use it. In short: **nothing leaves your device.**
 
-## The short version
+## Information we collect
 
-The app does not collect, store, or share any personal information.
+None. RPN Calc does not collect, store, transmit or share any personal information. The app has:
 
-## Details
+- no accounts or sign-in
+- no analytics or usage tracking
+- no advertising
+- no third-party software development kits (SDKs)
+- no network connections
 
-- **No personal data.** The app does not ask for or collect your name, email address, phone number, or any other personal information. There are no accounts or sign-ins.
-- **No location tracking.** The app does not access your device's location.
-- **No analytics, advertising, or tracking.** The app contains no analytics tools, advertising, or third-party tracking code, and does not track you across other apps or websites.
-- **Works offline.** All audio narration and photos are built into the app. The app does not send any information over the internet.
-- **Links to other websites.** Some exhibit pages include links to outside websites, such as Wikipedia. These open in your web browser and are governed by those websites' own privacy policies.
-- **Apple.** If you have chosen to share diagnostics with app developers in your device's settings, Apple may provide anonymous crash reports. This is controlled by you and handled under Apple's privacy policy.
+## Information stored on your device
 
-## Children's privacy
+To work like a calculator with continuous memory, RPN Calc saves its current state on your iPhone using standard iOS storage. That includes the numbers on the stack, the storage registers, financial values, cash flows, statistics data and your settings (such as decimal places and angle mode). This data never leaves your device and isn't accessible to us. Deleting the app deletes it.
 
-Because the app collects no information from anyone, it collects no information from children.
+## Clipboard
+
+RPN Calc only uses the clipboard when you choose **Copy** or **Paste** from the display's menu. It never reads the clipboard on its own.
+
+## Children
+
+RPN Calc is suitable for all ages and collects no information from anyone, including children.
 
 ## Changes to this policy
 
@@ -27,4 +32,4 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## Contact
 
-Questions about this policy? Email: vadersurfer@icloud.com.
+Questions? Email vadersurfer@icloud.com.
