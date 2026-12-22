@@ -2,7 +2,7 @@
 
 A classic-style Reverse Polish Notation (RPN) calculator for iPhone, for finance, statistics and science.
 
-<!-- Add a screenshot here once the page is set up, e.g. ![RPN Calc](screenshot-1-keypad.png) -->
+![RPN Calc](0-default.png) 
 
 ## Features
 
